@@ -1,0 +1,37 @@
+{
+    "name": "urlcv/meeting-cost-calculator",
+    "description": "Estimate how much a meeting costs based on attendee count, average salary, and duration. Frontend-only tool at urlcv.com.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["meetings", "cost", "salary", "productivity", "remote-work"],
+    "homepage": "https://urlcv.com/tools/meeting-cost-calculator",
+    "authors": [
+        {
+            "name": "URLCV",
+            "homepage": "https://urlcv.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2"
+    },
+    "suggest": {
+        "illuminate/support": "Required for Laravel integration (Blade views)"
+    },
+    "autoload": {
+        "psr-4": {
+            "URLCV\\MeetingCostCalculator\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "URLCV\\MeetingCostCalculator\\Laravel\\MeetingCostCalculatorServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
